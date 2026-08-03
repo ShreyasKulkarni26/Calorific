@@ -16,7 +16,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:3000/analyze-food",
+        `${import.meta.env.VITE_API_URL}/analyze-food`,
         {
           method: "POST",
           headers: {
@@ -46,7 +46,7 @@ function App() {
   async function saveToToday() {
   try {
     const response = await fetch(
-      "http://localhost:3000/food-entry",
+      `${import.meta.env.VITE_API_URL}/food-entry`,
       {
         method: "POST",
         headers: {
