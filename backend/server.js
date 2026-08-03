@@ -9,7 +9,15 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173",
+      "https://calorific-vgs3.vercel.app/",
+    ],
+  })
+);
+
 app.use(express.json());
 
 const ai = new GoogleGenAI({
